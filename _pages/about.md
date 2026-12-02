@@ -21,7 +21,7 @@ News:
 ------  
 
 **✯** [2026/12] - I will serve on the Early Career Editorial Board of Chinese Journal of Internet of Things **- 𝕟𝕖𝕨 !**.   
-**✯** [2026/12] - One paper accepted by AAAI **- 𝕟𝕖𝕨 !** 
+**✯** [2026/12] - One paper accepted by AAAI **- 𝕟𝕖𝕨 !**   
 **✯** [2026/11] - I will serve as a TPC Member for EuroS&P - **𝕟𝕖𝕨 !**   
 **✯** [2026/11] - One paper accepted by T-IFS **- 𝕟𝕖𝕨 !**   
 **✯** [2026/10] - I will serve a TPC Member for ACM CCS 2027 and USENIX conference on Secure Agentic AI Systems 2027 **- 𝕟𝕖𝕨 !**   
