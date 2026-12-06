@@ -20,6 +20,7 @@ You can also visit my Chinese page ([中文页面](\cn)).
 News:
 ------  
 
+**✯** [2026/12] - Two papers accepted by **USENIX Security 2027 - 𝕟𝕖𝕨 !**   
 **✯** [2026/12] - I will serve on the Early Career Editorial Board of Chinese Journal of Internet of Things **- 𝕟𝕖𝕨 !**.   
 **✯** [2026/12] - One paper accepted by AAAI **- 𝕟𝕖𝕨 !**   
 **✯** [2026/11] - I will serve as a TPC Member for EuroS&P - **𝕟𝕖𝕨 !**   
@@ -69,7 +70,7 @@ Selected Publications ([Complete List](\publications\)):
 
 <span style="color: blue;">I have published more than 60 papers. My publications appeared in top-tier conferences (e.g., IEEE S&P, USENIX Security,  ACM CCS, NDSS), and top-tier journals (e.g., TDSC).  </span>  
 
-<span style="color: blue;">**Top-tier security venues (25 papers):** IEEE S&P ('25, '26), USENIX-Security ('24,  '23, '20, '25x3, '26), CCS ('26,'25, '24x3, '23x2, '22x2),  NDSS ('23x3, '25x2, '26, '27)  </span>
+<span style="color: blue;">**Top-tier security venues (27 papers):** IEEE S&P ('25, '26), USENIX-Security ('24,  '23, '20, '25x3, '26, '27x2), CCS ('26,'25, '24x3, '23x2, '22x2),  NDSS ('23x3, '25x2, '26, '27)  </span>
 
 <span style="color: blue;">**Ranking Statistics:** CCF A: 38 papers, CCF B: 7 papers, CCF C: 5 papers  </span>   
 
