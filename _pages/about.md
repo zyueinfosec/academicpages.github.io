@@ -20,6 +20,7 @@ You can also visit my Chinese page ([中文页面](\cn)).
 News:
 ------  
 
+**✯** [2026/12] - One paper accepted by INFOCOM 2027 - **𝕟𝕖𝕨 !**     
 **✯** [2026/12] - Two papers accepted by **USENIX Security 2027 - 𝕟𝕖𝕨 !**   
 **✯** [2026/12] - I will serve on the Early Career Editorial Board of Chinese Journal of Internet of Things **- 𝕟𝕖𝕨 !**.   
 **✯** [2026/12] - One paper accepted by AAAI **- 𝕟𝕖𝕨 !**   
