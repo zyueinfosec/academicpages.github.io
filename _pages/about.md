@@ -60,11 +60,17 @@ News:
 
 Recent Research Interests:
 ------
-**LLM for Security**: [IEEE S&P 25],[EAAI 24],[EMNLP 24], [NDSS 26], [ASE 25]   
-**LLM Security and Applications**: [USENIX Security 25c],[IoT-J25],[CCS 23a],[ACL 25a], [ACL 25b]    
-**Mobile Security**: [USENIX Security 25b],[NDSS 25b],[CCS 23a],[CCS 23b],[NDSS 23c],[USENIX Security 23],[ICSE 23],[CCS 22b]    
-**IoT Security**: [USENIX Security 25a],[NDSS 25a],[CCS 24a],[CCS 24c],[NDSS 23b],[CCS 24b], [USENIX Security 24],[NDSS 23a],[CCS 22a],[NDSS 2026],[IEEE S&P 26]   
-**Program Analysis**: [CCS 24b],[USENIX Security 23],[ICSE 23],[NDSS 23a],[USENIX Security 25b],[NDSS 25b],[CCS 23a],[CCS 23b],[NDSS 23c],[CCS 22b]      
+**LLM for Security**: [T-IFS 2026d], [T-IFS 2026c], [T-IFS 2026b], [ISSTA 2026], [ASE 26], [IWQoS 2026], [IEEE S&P 25], [ASE 25]
+
+**AI Agent Security and Trustworthiness**: [NeurIPS 2026], [EMNLP 2026], [ICDCS 2026], [TDSC 2026], [ASE 26], [ICML 2026]
+
+**LLM Security and Applications**: [TDSC 2026], [NeurIPS 2026], [EMNLP 2026], [ICDCS 2026], [ICML 2026], [CCS 26], [T-IFS 2026a], [ACL 25a], [ACL 25b], [IoT-J25], [EMNLP 2024], [EAAI 2024], [HCC 24]
+
+**IoT Security**: [ACSAC 2026], [USENIX Security 26], [NDSS 26], [T-IFS 2026a], [T-IFS 2026c], [USENIX Security 25a], [USENIX Security 25c], [NDSS 25b], [IoT-J25], [TOPS 25], [CCS 2024a], [CCS 2024c], [USENIX Security 24]
+
+**Program Analysis**: [ASE 26], [ISSTA 2026], [T-IFS 2026b], [T-IFS 2026c], [T-IFS 2026d], [ASE 25], [IEEE S&P 25], [NDSS 25a], [CCS 2024b], [CCS 2024a], [CCS 2024c], [USENIX Security 24]
+
+**Network/Mobile Security**: [IEEE S&P 26], [USENIX Security 26], [NDSS 26], [CCS 25], [USENIX Security 25c], [INFOCOM 24],[USENIX Security 25b], [NDSS 25a], [AsiaCCS 24]    
 
 
 Selected Publications ([Complete List](\publications\)):  
