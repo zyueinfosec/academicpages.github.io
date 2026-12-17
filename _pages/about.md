@@ -20,6 +20,8 @@ You can also visit my Chinese page ([中文页面](\cn)).
 News:
 ------  
 
+**✯** [2026/12] - Our work accepted by Blackhat Asia **- 𝕟𝕖𝕨 !**  
+**✯** [2026/12] - One paper accepted by TDSC **- 𝕟𝕖𝕨 !**  
 **✯** [2026/12] - I will serve on the Associate Editor of **IEEE Transactions on Dependable and Secure Computing (TDSC)** **- 𝕟𝕖𝕨 !**.   
 **✯** [2026/12] - One paper accepted by INFOCOM 2027 - **𝕟𝕖𝕨 !**     
 **✯** [2026/12] - Two papers accepted by **USENIX Security 2027 - 𝕟𝕖𝕨 !**   
