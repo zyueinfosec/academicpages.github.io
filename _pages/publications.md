@@ -17,7 +17,6 @@ I have published 50+ papers (33 CCF-A). My publications appears in top tier conf
 
 **Conference Publications:**
 
-**2027:**  
 1. **[NDSS 27]** - Xinhui Shao, Zhen Ling, **Yue Zhang**, Yumeng Wei, Huaiyu Yan, Junzhou Luo, Jianping Wang, Xinwen Fu. “The SLIP Problem: Detecting Shared Legacy Isolation-breaking Pointers in MCU-Oriented Real-Time Operating Systems.” In Proceedings of the 34th Network and Distributed System Security Symposium (NDSS). **[Tier 1] [BIG4] [CCF-A]**
 2.  **[ACSAC 2026]** - Lan Luo, Zixia Liu, Xinhui Shao, Yumeng Wei, Shan Wang, Zhen Ling, Xiao Zheng, **Yue Zhang**, Xinwen Fu, Med-ASLR: Memory-Efficient Differentiated Address Space Layout Randomization for Resource-Constrained IoT Devices, Annual Computer Security Applications Conference (ACSAC), 2026 **[CCF-B]** 
 3. **[T-IFS 2026d]** - Li, Yue, Xiao Li, Hao Wu, Minghui Xu, **Yue Zhang**, Xiuzhen Cheng, Fengyuan Xu, and Sheng Zhong. "From Miscontextion to Misconceptions: Rethinking LLM-Based Vulnerability Detection through Context-Rich Evaluation." IEEE Transactions on Information Forensics and Security (2026). **[CCF-A]**  
